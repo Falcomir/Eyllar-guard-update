@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "download_url": "",
-  "sha256": "",
+  "download_url": "https://github.com/Falcomir/Eyllar-guard-update/releases/download/v1.0.0/Eyllar_v1.0.0.zip",
+  "sha256": "test_hash_123",
   "release_notes": "Initial release of Eyllar Guard. Added S-Rank Gamified Security and Auto-Updater."
 }
